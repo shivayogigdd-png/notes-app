@@ -1,0 +1,23 @@
+.note {
+    border: 1px solid gray;
+    padding: 2rem;
+    font-size: 1rem;
+    color: #333;
+    height: 10rem;
+    border-radius: 0.5rem;
+    background-color: burlywood;
+    margin-top: 1rem;
+}
+
+.high{
+    background-color: red;
+
+}
+
+.medium{
+    background-color: yellow;
+}
+
+.low{
+    background-color: green;
+}
